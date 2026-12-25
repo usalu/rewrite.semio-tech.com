@@ -1,0 +1,34 @@
+{
+ "schema": "semio.web.packed-files/v1",
+ "files": [
+  {
+   "path": "🔌️plugin-modules/🔱️trinity/semio_hub_trinity_component.core.wasm",
+   "bytes": 116770614,
+   "sha256": "4ce923c9fde6f1995f5ff375d99c818f436b777716d1913473beff1bda7b60d6",
+   "encoding": "gzip",
+   "encodedBytes": 28406118,
+   "parts": [
+    {
+     "path": "🔌️plugin-modules/🔱️trinity/semio_hub_trinity_component.core.wasm.gz.000",
+     "bytes": 8388608,
+     "sha256": "ee7ac85f1a5321461564021302a8554a6ffd59e12beedeaaa748dc463b472e12"
+    },
+    {
+     "path": "🔌️plugin-modules/🔱️trinity/semio_hub_trinity_component.core.wasm.gz.001",
+     "bytes": 8388608,
+     "sha256": "9f9b8487bc23180bca70a34be7537446a18587f9d4f811129ce61d91ec3098fb"
+    },
+    {
+     "path": "🔌️plugin-modules/🔱️trinity/semio_hub_trinity_component.core.wasm.gz.002",
+     "bytes": 8388608,
+     "sha256": "6f3450d827acd34f9b45d79bebddec319b19d42af45bdd4dd4562c489e1fe3e5"
+    },
+    {
+     "path": "🔌️plugin-modules/🔱️trinity/semio_hub_trinity_component.core.wasm.gz.003",
+     "bytes": 3240294,
+     "sha256": "943a02ed0af757d55cecb9d7fa6e4cf84ed334957984a53d4ca462ab20b8f99f"
+    }
+   ]
+  }
+ ]
+}

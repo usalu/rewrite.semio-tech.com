@@ -1,0 +1,13 @@
+{
+  "schema": "semio.plugin.component-receipt/v1",
+  "pluginId": "trinity",
+  "packageId": "semio:trinity",
+  "profile": "release",
+  "target": "wasm32-wasip2",
+  "wasmSha256": "5d3b32e103f979acc31118b11fec39685ec73084812f67ca93b140eafb7d9301",
+  "wasmBytes": 174359478,
+  "semanticDescriptorSha256": "9d8603e096b754d7c8f51b79058b71076827f0fc013dd57d8353ee6760e428bf",
+  "toolchain": "rustc 1.99.0-nightly (9f36de775bc636c8e88c31a173c2bcb6995956a0)",
+  "sourceTreeDigest": "1adc754a1f4daf035de028446cfe2d6f9c5a25170e80eb86bc1c9f4eeaf42d58",
+  "provenanceSha256": "2f19f1ad69c7f9a6c4e79b72678e2a1777a4045926182cd3e419f77cc0bc97a1"
+}
