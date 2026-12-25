@@ -411,30 +411,40 @@ class ShardCoreModules {
     return this.entries.get(url)?.holders.size ?? 0;
   }
 }
-function trackBootDownload(url, response, channel) {
-  if (typeof BroadcastChannel !== "function" || typeof TransformStream !== "function" || !response.body)
-    return response;
-  const port = new BroadcastChannel(channel);
-  if (!response.ok) {
-    port.postMessage({ url, failed: !0 });
+async function trackBootDownload(url, request, channel) {
+  if (typeof BroadcastChannel !== "function" || typeof ReadableStream !== "function")
+    return request;
+  const report = (message) => {
+    const port = new BroadcastChannel(channel);
+    port.postMessage({ url, ...message });
     port.close();
+  }, failing = (error) => {
+    report({ failed: !0 });
+    throw error;
+  }, response = await Promise.resolve(request).catch(failing);
+  if (!response.ok)
+    report({ failed: !0 });
+  if (!response.ok || !response.body)
     return response;
-  }
+  const reader = response.body.getReader();
   let loaded = 0, reported = 0;
-  const counted = response.body.pipeThrough(new TransformStream({
-    transform(chunk, controller) {
-      loaded += chunk.byteLength;
+  const counted = new ReadableStream({
+    async pull(controller) {
+      const chunk = await reader.read().catch(failing);
+      if (chunk.done) {
+        report({ loaded });
+        controller.close();
+        return;
+      }
+      loaded += chunk.value.byteLength;
       if (loaded - reported >= 131072) {
         reported = loaded;
-        port.postMessage({ url, loaded });
+        report({ loaded });
       }
-      controller.enqueue(chunk);
+      controller.enqueue(chunk.value);
     },
-    flush() {
-      port.postMessage({ url, loaded });
-      port.close();
-    }
-  }));
+    cancel: (reason) => reader.cancel(reason)
+  });
   return new Response(counted, { status: response.status, statusText: response.statusText, headers: response.headers });
 }
 const setWasmMemoryMaximum = function setWasmMemoryMaximumV1(module, maximumBytes) {
@@ -750,7 +760,7 @@ const coreModules = new ShardCoreModules(async (url) => {
   const compile = memoryBytes === undefined ? (bytes) => WebAssembly.compileStreaming(bytes) : async (bytes) => WebAssembly.compile(setWasmMemoryMaximum(new Uint8Array(await bytes.arrayBuffer()), memoryBytes));
   const packed = await packedCores.load(url, compile, memoryBytes === undefined ? (bytes) => WebAssembly.compile(bytes) : undefined);
   if (packed !== null) return packed;
-  const response = trackBootDownload(url, await fetch(url), "semio.boot-progress");
+  const response = await trackBootDownload(url, fetch(url), "semio.boot-progress");
   const gzipped = new URL(url).pathname.endsWith(".wasm.gz.bin");
   if (!gzipped && memoryBytes === undefined) return WebAssembly.compileStreaming(response);
   if (!response.ok || !response.body) throw new Error("Component core fetch failed (" + response.status + "): " + url);

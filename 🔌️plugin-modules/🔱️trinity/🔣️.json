@@ -2984,19 +2984,20 @@
           },
           {
             "args": [],
-            "iconId": "mouse-pointer-2",
-            "id": "clearSelection",
+            "category": "selection",
+            "iconId": "maximize-2",
+            "id": "selectAll",
             "inPalette": true,
-            "keys": "escape",
+            "keys": "mod+a",
             "kind": "interaction",
             "label": {
               "native": {
-                "de": "Auswahl aufheben",
-                "en": "Clear Selection"
+                "de": "Alles auswählen",
+                "en": "Select All"
               },
               "reuse": {
-                "de": "Auswahl aufheben",
-                "en": "Clear Selection"
+                "de": "Alles auswählen",
+                "en": "Select All"
               }
             },
             "semantics": {
@@ -3030,19 +3031,20 @@
           },
           {
             "args": [],
-            "iconId": "maximize-2",
-            "id": "selectAll",
+            "category": "selection",
+            "iconId": "mouse-pointer-2",
+            "id": "clearSelection",
             "inPalette": true,
-            "keys": "mod+a",
+            "keys": "escape",
             "kind": "interaction",
             "label": {
               "native": {
-                "de": "Alles auswählen",
-                "en": "Select All"
+                "de": "Auswahl aufheben",
+                "en": "Clear Selection"
               },
               "reuse": {
-                "de": "Alles auswählen",
-                "en": "Select All"
+                "de": "Auswahl aufheben",
+                "en": "Clear Selection"
               }
             },
             "semantics": {
@@ -5065,34 +5067,34 @@
           {
             "args": [],
             "category": "edit",
-            "iconId": "copy",
-            "id": "copy",
+            "iconId": "scissors",
+            "id": "cut",
             "inPalette": true,
             "keybindings": [
               {
-                "chord": "mod+c"
+                "chord": "mod+x"
               }
             ],
             "kind": "clipboard",
             "label": {
               "native": {
-                "de": "Kopieren",
-                "en": "Copy"
+                "de": "Ausschneiden",
+                "en": "Cut"
               },
               "reuse": {
-                "de": "Kopieren",
-                "en": "Copy"
+                "de": "Ausschneiden",
+                "en": "Cut"
               }
             },
             "semantics": {
               "description": {
                 "native": {
-                  "de": "Kopiert die aktuelle Auswahl des fokussierten Fensters in die Zwischenablage.",
-                  "en": "Copies the current selection of the focused window onto the workspace clipboard."
+                  "de": "Entfernt die aktuelle Auswahl aus dem Artefakt und legt sie in der Zwischenablage ab.",
+                  "en": "Removes the current selection from the artifact and puts it on the workspace clipboard."
                 },
                 "reuse": {
-                  "de": "Kopiert die aktuelle Auswahl des fokussierten Fensters in die Zwischenablage.",
-                  "en": "Copies the current selection of the focused window onto the workspace clipboard."
+                  "de": "Entfernt die aktuelle Auswahl aus dem Artefakt und legt sie in der Zwischenablage ab.",
+                  "en": "Removes the current selection from the artifact and puts it on the workspace clipboard."
                 }
               },
               "effects": {
@@ -5122,34 +5124,34 @@
           {
             "args": [],
             "category": "edit",
-            "iconId": "scissors",
-            "id": "cut",
+            "iconId": "copy",
+            "id": "copy",
             "inPalette": true,
             "keybindings": [
               {
-                "chord": "mod+x"
+                "chord": "mod+c"
               }
             ],
             "kind": "clipboard",
             "label": {
               "native": {
-                "de": "Ausschneiden",
-                "en": "Cut"
+                "de": "Kopieren",
+                "en": "Copy"
               },
               "reuse": {
-                "de": "Ausschneiden",
-                "en": "Cut"
+                "de": "Kopieren",
+                "en": "Copy"
               }
             },
             "semantics": {
               "description": {
                 "native": {
-                  "de": "Entfernt die aktuelle Auswahl aus dem Artefakt und legt sie in der Zwischenablage ab.",
-                  "en": "Removes the current selection from the artifact and puts it on the workspace clipboard."
+                  "de": "Kopiert die aktuelle Auswahl des fokussierten Fensters in die Zwischenablage.",
+                  "en": "Copies the current selection of the focused window onto the workspace clipboard."
                 },
                 "reuse": {
-                  "de": "Entfernt die aktuelle Auswahl aus dem Artefakt und legt sie in der Zwischenablage ab.",
-                  "en": "Removes the current selection from the artifact and puts it on the workspace clipboard."
+                  "de": "Kopiert die aktuelle Auswahl des fokussierten Fensters in die Zwischenablage.",
+                  "en": "Copies the current selection of the focused window onto the workspace clipboard."
                 }
               },
               "effects": {
@@ -5837,17 +5839,17 @@
           },
           {
             "action": {
-              "action": "copy",
-              "controllerId": "s.trinity.jack@1/*#editor"
-            },
-            "keys": "mod+c"
-          },
-          {
-            "action": {
               "action": "cut",
               "controllerId": "s.trinity.jack@1/*#editor"
             },
             "keys": "mod+x"
+          },
+          {
+            "action": {
+              "action": "copy",
+              "controllerId": "s.trinity.jack@1/*#editor"
+            },
+            "keys": "mod+c"
           },
           {
             "action": {
@@ -5858,17 +5860,17 @@
           },
           {
             "action": {
-              "action": "clearSelection",
-              "controllerId": "s.trinity.jack@1/*#editor"
-            },
-            "keys": "escape"
-          },
-          {
-            "action": {
               "action": "selectAll",
               "controllerId": "s.trinity.jack@1/*#editor"
             },
             "keys": "mod+a"
+          },
+          {
+            "action": {
+              "action": "clearSelection",
+              "controllerId": "s.trinity.jack@1/*#editor"
+            },
+            "keys": "escape"
           },
           {
             "action": {
@@ -10161,19 +10163,20 @@
           },
           {
             "args": [],
-            "iconId": "mouse-pointer-2",
-            "id": "clearSelection",
+            "category": "selection",
+            "iconId": "maximize-2",
+            "id": "selectAll",
             "inPalette": true,
-            "keys": "escape",
+            "keys": "mod+a",
             "kind": "interaction",
             "label": {
               "native": {
-                "de": "Auswahl aufheben",
-                "en": "Clear Selection"
+                "de": "Alles auswählen",
+                "en": "Select All"
               },
               "reuse": {
-                "de": "Auswahl aufheben",
-                "en": "Clear Selection"
+                "de": "Alles auswählen",
+                "en": "Select All"
               }
             },
             "semantics": {
@@ -10207,19 +10210,20 @@
           },
           {
             "args": [],
-            "iconId": "maximize-2",
-            "id": "selectAll",
+            "category": "selection",
+            "iconId": "mouse-pointer-2",
+            "id": "clearSelection",
             "inPalette": true,
-            "keys": "mod+a",
+            "keys": "escape",
             "kind": "interaction",
             "label": {
               "native": {
-                "de": "Alles auswählen",
-                "en": "Select All"
+                "de": "Auswahl aufheben",
+                "en": "Clear Selection"
               },
               "reuse": {
-                "de": "Alles auswählen",
-                "en": "Select All"
+                "de": "Auswahl aufheben",
+                "en": "Clear Selection"
               }
             },
             "semantics": {
@@ -12264,34 +12268,34 @@
           {
             "args": [],
             "category": "edit",
-            "iconId": "copy",
-            "id": "copy",
+            "iconId": "scissors",
+            "id": "cut",
             "inPalette": true,
             "keybindings": [
               {
-                "chord": "mod+c"
+                "chord": "mod+x"
               }
             ],
             "kind": "clipboard",
             "label": {
               "native": {
-                "de": "Kopieren",
-                "en": "Copy"
+                "de": "Ausschneiden",
+                "en": "Cut"
               },
               "reuse": {
-                "de": "Kopieren",
-                "en": "Copy"
+                "de": "Ausschneiden",
+                "en": "Cut"
               }
             },
             "semantics": {
               "description": {
                 "native": {
-                  "de": "Kopiert die aktuelle Auswahl des fokussierten Fensters in die Zwischenablage.",
-                  "en": "Copies the current selection of the focused window onto the workspace clipboard."
+                  "de": "Entfernt die aktuelle Auswahl aus dem Artefakt und legt sie in der Zwischenablage ab.",
+                  "en": "Removes the current selection from the artifact and puts it on the workspace clipboard."
                 },
                 "reuse": {
-                  "de": "Kopiert die aktuelle Auswahl des fokussierten Fensters in die Zwischenablage.",
-                  "en": "Copies the current selection of the focused window onto the workspace clipboard."
+                  "de": "Entfernt die aktuelle Auswahl aus dem Artefakt und legt sie in der Zwischenablage ab.",
+                  "en": "Removes the current selection from the artifact and puts it on the workspace clipboard."
                 }
               },
               "effects": {
@@ -12321,34 +12325,34 @@
           {
             "args": [],
             "category": "edit",
-            "iconId": "scissors",
-            "id": "cut",
+            "iconId": "copy",
+            "id": "copy",
             "inPalette": true,
             "keybindings": [
               {
-                "chord": "mod+x"
+                "chord": "mod+c"
               }
             ],
             "kind": "clipboard",
             "label": {
               "native": {
-                "de": "Ausschneiden",
-                "en": "Cut"
+                "de": "Kopieren",
+                "en": "Copy"
               },
               "reuse": {
-                "de": "Ausschneiden",
-                "en": "Cut"
+                "de": "Kopieren",
+                "en": "Copy"
               }
             },
             "semantics": {
               "description": {
                 "native": {
-                  "de": "Entfernt die aktuelle Auswahl aus dem Artefakt und legt sie in der Zwischenablage ab.",
-                  "en": "Removes the current selection from the artifact and puts it on the workspace clipboard."
+                  "de": "Kopiert die aktuelle Auswahl des fokussierten Fensters in die Zwischenablage.",
+                  "en": "Copies the current selection of the focused window onto the workspace clipboard."
                 },
                 "reuse": {
-                  "de": "Entfernt die aktuelle Auswahl aus dem Artefakt und legt sie in der Zwischenablage ab.",
-                  "en": "Removes the current selection from the artifact and puts it on the workspace clipboard."
+                  "de": "Kopiert die aktuelle Auswahl des fokussierten Fensters in die Zwischenablage.",
+                  "en": "Copies the current selection of the focused window onto the workspace clipboard."
                 }
               },
               "effects": {
@@ -13497,17 +13501,17 @@
           },
           {
             "action": {
-              "action": "copy",
-              "controllerId": "s.trinity.rewriting@1/*#editor"
-            },
-            "keys": "mod+c"
-          },
-          {
-            "action": {
               "action": "cut",
               "controllerId": "s.trinity.rewriting@1/*#editor"
             },
             "keys": "mod+x"
+          },
+          {
+            "action": {
+              "action": "copy",
+              "controllerId": "s.trinity.rewriting@1/*#editor"
+            },
+            "keys": "mod+c"
           },
           {
             "action": {
@@ -13518,17 +13522,17 @@
           },
           {
             "action": {
-              "action": "clearSelection",
-              "controllerId": "s.trinity.rewriting@1/*#editor"
-            },
-            "keys": "escape"
-          },
-          {
-            "action": {
               "action": "selectAll",
               "controllerId": "s.trinity.rewriting@1/*#editor"
             },
             "keys": "mod+a"
+          },
+          {
+            "action": {
+              "action": "clearSelection",
+              "controllerId": "s.trinity.rewriting@1/*#editor"
+            },
+            "keys": "escape"
           },
           {
             "action": {
