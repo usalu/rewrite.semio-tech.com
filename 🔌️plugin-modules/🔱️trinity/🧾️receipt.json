@@ -4,10 +4,10 @@
   "packageId": "semio:trinity",
   "profile": "release",
   "target": "wasm32-wasip2",
-  "wasmSha256": "8902c1aaf0cae87f90ce1ab6fc3365e09580df5a9b96c0e28e3e3b3a61c02bd0",
-  "wasmBytes": 174784269,
-  "semanticDescriptorSha256": "fdb437dbc0aafc5d8322d4a65d5e2cae57b33e72172055cd7629c7ab980e1213",
+  "wasmSha256": "555e1bf4588cc9d9bbf6b0480453fad6e77d0bc68e2a33363864cda07dfb837d",
+  "wasmBytes": 174663645,
+  "semanticDescriptorSha256": "d27874d4e980db65d8ce54d541991077551798d93e69001f7ee3eed4f14f900e",
   "toolchain": "rustc 1.99.0-nightly (9f36de775bc636c8e88c31a173c2bcb6995956a0)",
-  "sourceTreeDigest": "4446f0240aa83cb75de2194f2189b576c33fe678a1a8953c57b1c80997b814c3",
+  "sourceTreeDigest": "a54a15e506e1ff25aec46ee7430a84846a52ce032cc81a734a9e928b8c28e390",
   "provenanceSha256": "2f19f1ad69c7f9a6c4e79b72678e2a1777a4045926182cd3e419f77cc0bc97a1"
 }
