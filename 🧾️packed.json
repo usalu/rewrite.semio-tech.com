@@ -3,30 +3,30 @@
  "files": [
   {
    "path": "🔌️plugin-modules/🔱️trinity/semio_hub_trinity_component.core.wasm",
-   "bytes": 124807634,
-   "sha256": "85f74079708d2a2bcf6f70be38f2cf0b68ad0f34103ba86d2959bf8060801215",
+   "bytes": 124798114,
+   "sha256": "2b14ad1c5a23c5465c610960613f92580378c857bd94bd5d7c67c4a4baa32443",
    "encoding": "gzip",
-   "encodedBytes": 25228340,
+   "encodedBytes": 25224945,
    "parts": [
     {
      "path": "🔌️plugin-modules/🔱️trinity/semio_hub_trinity_component.core.wasm.gz.000",
      "bytes": 8388608,
-     "sha256": "43b5e71c31f3c06d65eb3f3500e683f48ed48a03f9be362a00e2742e930516b9"
+     "sha256": "bd74555087d742566b2dbd307c45b374e666b26a2d78b86d7785102e03b4139b"
     },
     {
      "path": "🔌️plugin-modules/🔱️trinity/semio_hub_trinity_component.core.wasm.gz.001",
      "bytes": 8388608,
-     "sha256": "839cf0a6031a03db752fc2345c159c27e572cce82fcc60249c83796e5de387b2"
+     "sha256": "abbd73c71479c1b0695a205ecaef5900418ab9201189d1a23477ad05b7c781ef"
     },
     {
      "path": "🔌️plugin-modules/🔱️trinity/semio_hub_trinity_component.core.wasm.gz.002",
      "bytes": 8388608,
-     "sha256": "4a7619e6c3fae8ad2e38f81b83bd1e8c0a08ed5fb9d17fde4b2a3409f8498618"
+     "sha256": "013c5ec3cd447934cf7c101283aae9db18aefbb5adf59f97350c1f8d4a370efc"
     },
     {
      "path": "🔌️plugin-modules/🔱️trinity/semio_hub_trinity_component.core.wasm.gz.003",
-     "bytes": 62516,
-     "sha256": "28135b22c4ad27bc2ca5febbaceb45ca1b8a4f03f33ea3881b41add62c6a7a52"
+     "bytes": 59121,
+     "sha256": "f55221973cf81dba277b0607b50bd70daa9a2085314bbf3dcf4a9035534a61e9"
     }
    ]
   }
